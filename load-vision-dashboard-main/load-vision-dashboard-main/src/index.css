@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Energy Dashboard Color Palette */
+    --background: 220 25% 5%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 25% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 25% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Electric Blue Primary */
+    --primary: 210 100% 56%;
+    --primary-foreground: 220 25% 5%;
+    --primary-muted: 210 100% 45%;
+
+    /* Forecast Orange */
+    --secondary: 25 95% 55%;
+    --secondary-foreground: 220 25% 5%;
+
+    --muted: 220 15% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 210 80% 65%;
+    --accent-foreground: 220 25% 5%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 15%;
+    --ring: 210 100% 56%;
+
+    /* Dashboard Specific Colors */
+    --actual-load: 210 100% 56%;
+    --forecast-load: 25 95% 55%;
+    --success: 210 80% 65%;
+    --warning: 45 93% 58%;
+    --chart-grid: 220 15% 25%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 100% 56%), hsl(210 100% 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(25 95% 55%), hsl(25 95% 45%));
+    --gradient-bg: linear-gradient(180deg, hsl(220 25% 5%), hsl(220 25% 8%));
+    
+    /* Shadows */
+    --shadow-glow: 0 0 20px hsl(210 100% 56% / 0.3);
+    --shadow-card: 0 4px 12px hsl(220 25% 3% / 0.5);
+    --shadow-phosphor: 0 0 20px hsl(210 100% 60% / 0.6), 0 0 40px hsl(210 100% 60% / 0.3), inset 0 0 2px hsl(210 100% 60% / 0.8);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode inherits the same colors */
+    --background: 220 25% 5%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 25% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 25% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 100% 56%;
+    --primary-foreground: 220 25% 5%;
+
+    --secondary: 25 95% 55%;
+    --secondary-foreground: 220 25% 5%;
+
+    --muted: 220 15% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 210 80% 65%;
+    --accent-foreground: 220 25% 5%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 15%;
+    --ring: 210 100% 56%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
